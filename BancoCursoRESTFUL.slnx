@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/core/">
+    <Project Path="aplication/aplication.csproj" Id="05971020-e18c-4c64-9545-b1a3920694b7" />
+    <Project Path="domain/domain.csproj" Id="9e439322-9f7e-4f3a-b26e-fd944f7bc86b" />
+  </Folder>
+  <Folder Name="/src/infrastructure/">
+    <Project Path="persistence/persistence.csproj" Id="cea773e3-433d-4b8e-9413-cd5cfbe9a2a2" />
+    <Project Path="shared/shared.csproj" Id="816f4c2a-7b7f-44c4-b8d1-1915638b1f24" />
+  </Folder>
+  <Folder Name="/src/infrastructure/Context/" />
+  <Folder Name="/src/presentation/">
+    <Project Path="webApi/webApi.csproj" Id="44e789e9-eeb4-4d2e-b736-950eced3c974" />
+  </Folder>
+</Solution>

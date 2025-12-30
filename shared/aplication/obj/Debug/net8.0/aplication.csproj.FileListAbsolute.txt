@@ -1,0 +1,12 @@
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\bin\Debug\net8.0\aplication.deps.json
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\bin\Debug\net8.0\aplication.dll
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\bin\Debug\net8.0\aplication.pdb
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.AssemblyInfoInputs.cache
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.AssemblyInfo.cs
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.csproj.CoreCompileInputs.cache
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.dll
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\refint\aplication.dll
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.pdb
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\ref\aplication.dll
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\aplication\obj\Debug\net8.0\aplication.csproj.AssemblyReference.cache

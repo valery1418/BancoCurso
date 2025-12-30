@@ -1,0 +1,5 @@
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\persistence\obj\Debug\net8.0\persistence.csproj.AssemblyReference.cache
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\persistence\obj\Debug\net8.0\persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\persistence\obj\Debug\net8.0\persistence.AssemblyInfoInputs.cache
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\persistence\obj\Debug\net8.0\persistence.AssemblyInfo.cs
+C:\Users\valery.bermudez\source\repos\BancoCursoRESTFUL\persistence\obj\Debug\net8.0\persistence.csproj.CoreCompileInputs.cache

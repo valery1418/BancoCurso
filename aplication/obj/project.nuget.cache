@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Sgl8aRFwDs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\valery.bermudez\\source\\repos\\BancoCursoRESTFUL\\aplication\\Aplication.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\valery.bermudez\\.nuget\\packages\\mediatr\\11.0.0\\mediatr.11.0.0.nupkg.sha512",
+    "C:\\Users\\valery.bermudez\\.nuget\\packages\\mediatr.contracts\\1.0.1\\mediatr.contracts.1.0.1.nupkg.sha512",
+    "C:\\Users\\valery.bermudez\\.nuget\\packages\\mediatr.extensions.microsoft.dependencyinjection\\11.1.0\\mediatr.extensions.microsoft.dependencyinjection.11.1.0.nupkg.sha512",
+    "C:\\Users\\valery.bermudez\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\7.0.0\\microsoft.extensions.dependencyinjection.abstractions.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
